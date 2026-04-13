@@ -1,0 +1,11 @@
+bin/
+obj/
+
+.vs/
+.codex
+*.user
+*.suo
+
+TestResults/
+*.cache
+*.pdb
